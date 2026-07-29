@@ -1,0 +1,9 @@
+services:
+  generator:
+    build:
+      context: .
+      dockerfile: Dockerfile.vercel
+    ports:
+      - "8080:80"
+    environment:
+      PORT: "80"

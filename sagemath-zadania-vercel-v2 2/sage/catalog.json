@@ -1,0 +1,1293 @@
+{
+  "app_name": "Generator zestawów z Matematyki",
+  "course_default": "Matematyka 1",
+  "documents": [
+    {
+      "id": "hw-1",
+      "kind": "homework",
+      "number": 1,
+      "title": "Zajęcia 1",
+      "topic": "Logika zdań",
+      "default_title": "Praca domowa 1",
+      "tasks": [
+        {
+          "id": "z1zad0",
+          "label": "Wartość logiczna zdania",
+          "instance": 1
+        },
+        {
+          "id": "z1zad1",
+          "label": "Wartość formuły — podstawienie I",
+          "instance": 2
+        },
+        {
+          "id": "z1zad2",
+          "label": "Wartość formuły — podstawienie II",
+          "instance": 3
+        },
+        {
+          "id": "z1zad3",
+          "label": "Badanie tautologii I",
+          "instance": 4
+        },
+        {
+          "id": "z1zad4",
+          "label": "Badanie tautologii II",
+          "instance": 5
+        },
+        {
+          "id": "z1zad5",
+          "label": "Zdania i funkcje zdaniowe",
+          "instance": 6
+        },
+        {
+          "id": "z1zad6",
+          "label": "Kwantyfikatory i wartość zdania",
+          "instance": 7
+        }
+      ]
+    },
+    {
+      "id": "hw-2",
+      "kind": "homework",
+      "number": 2,
+      "title": "Zajęcia 2",
+      "topic": "Zbiory i działania na zbiorach",
+      "default_title": "Praca domowa 2",
+      "tasks": [
+        {
+          "id": "z2zad0",
+          "label": "Liczność zbioru",
+          "instance": 1
+        },
+        {
+          "id": "z2zad1",
+          "label": "Wszystkie podzbiory",
+          "instance": 2
+        },
+        {
+          "id": "z2zad2",
+          "label": "Iloczyn kartezjański na płaszczyźnie",
+          "instance": 3
+        },
+        {
+          "id": "z2zad3",
+          "label": "Działania na zbiorach I",
+          "instance": 4
+        },
+        {
+          "id": "z2zad4",
+          "label": "Działania na zbiorach II",
+          "instance": 5
+        },
+        {
+          "id": "z2zad5",
+          "label": "Działania na przedziałach",
+          "instance": 6
+        },
+        {
+          "id": "z2zad6",
+          "label": "Dowód tożsamości zbiorowej",
+          "instance": 7
+        }
+      ]
+    },
+    {
+      "id": "hw-3",
+      "kind": "homework",
+      "number": 3,
+      "title": "Zajęcia 3",
+      "topic": "Indukcja, relacje i funkcje",
+      "default_title": "Praca domowa 3",
+      "tasks": [
+        {
+          "id": "z3zad0",
+          "label": "Indukcja matematyczna",
+          "instance": 1
+        },
+        {
+          "id": "z3zad1",
+          "label": "Relacja w X × Y",
+          "instance": 2
+        },
+        {
+          "id": "z3zad2",
+          "label": "Własności relacji",
+          "instance": 3
+        },
+        {
+          "id": "z3zad00",
+          "label": "Złożenie funkcji — obliczenie wartości",
+          "instance": 4
+        },
+        {
+          "id": "z3zad3",
+          "label": "Iniekcja i surjekcja",
+          "instance": 5
+        },
+        {
+          "id": "z3zad4",
+          "label": "Składanie funkcji",
+          "instance": 6
+        },
+        {
+          "id": "z3zad5",
+          "label": "Funkcja odwrotna",
+          "instance": 7
+        }
+      ]
+    },
+    {
+      "id": "hw-4",
+      "kind": "homework",
+      "number": 4,
+      "title": "Zajęcia 4",
+      "topic": "Funkcje i trygonometria",
+      "default_title": "Praca domowa 4",
+      "tasks": [
+        {
+          "id": "z4zad0",
+          "label": "Wykres funkcji i nierówność",
+          "instance": 1
+        },
+        {
+          "id": "z4zad1",
+          "label": "Równanie trygonometryczne",
+          "instance": 2
+        },
+        {
+          "id": "z4zad2",
+          "label": "Tożsamość trygonometryczna",
+          "instance": 3
+        },
+        {
+          "id": "z4zad3",
+          "label": "Wzory sumy i różnicy kątów",
+          "instance": 4
+        }
+      ]
+    },
+    {
+      "id": "hw-5",
+      "kind": "homework",
+      "number": 5,
+      "title": "Zajęcia 5",
+      "topic": "Grupy, działania i ciała",
+      "default_title": "Praca domowa 5",
+      "tasks": [
+        {
+          "id": "z5zad0",
+          "label": "Grupa i grupa abelowa",
+          "instance": 1
+        },
+        {
+          "id": "z5zad1",
+          "label": "Badanie ciała I",
+          "instance": 2
+        },
+        {
+          "id": "z5zad2",
+          "label": "Badanie ciała II",
+          "instance": 3
+        },
+        {
+          "id": "z5zad3",
+          "label": "Tablice działań w zbiorze dwuelementowym",
+          "instance": 4
+        }
+      ]
+    },
+    {
+      "id": "hw-6",
+      "kind": "homework",
+      "number": 6,
+      "title": "Zajęcia 6",
+      "topic": "Liczby zespolone — postacie i działania",
+      "default_title": "Praca domowa 6",
+      "tasks": [
+        {
+          "id": "z6zad0",
+          "label": "Postać trygonometryczna i wykładnicza",
+          "instance": 1
+        },
+        {
+          "id": "z6zad1",
+          "label": "Sprzężenie liczb zespolonych",
+          "instance": 2
+        },
+        {
+          "id": "z6zad2",
+          "label": "Działania w postaci algebraicznej",
+          "instance": 3
+        },
+        {
+          "id": "z6zad3",
+          "label": "Działania w postaci wykładniczej",
+          "instance": 4
+        },
+        {
+          "id": "z6zad4",
+          "label": "Działania mieszane",
+          "instance": 5
+        },
+        {
+          "id": "z6zad5",
+          "label": "Zadanie z podanymi liczbami zespolonymi",
+          "instance": 6
+        }
+      ]
+    },
+    {
+      "id": "hw-7",
+      "kind": "homework",
+      "number": 7,
+      "title": "Zajęcia 7",
+      "topic": "Równania i zbiory na płaszczyźnie zespolonej",
+      "default_title": "Praca domowa 7",
+      "tasks": [
+        {
+          "id": "z7zad0",
+          "label": "Równanie zespolone — część rzeczywista i urojona I",
+          "instance": 1
+        },
+        {
+          "id": "z7zad1",
+          "label": "Równanie zespolone — część rzeczywista i urojona II",
+          "instance": 2
+        },
+        {
+          "id": "z7zad2",
+          "label": "Równanie zespolone — część rzeczywista i urojona III",
+          "instance": 3
+        },
+        {
+          "id": "z7zad3",
+          "label": "Równanie w dziedzinie zespolonej",
+          "instance": 4
+        },
+        {
+          "id": "z7zad3",
+          "label": "Równanie w dziedzinie zespolonej",
+          "instance": 5
+        },
+        {
+          "id": "z7zad5",
+          "label": "Zbiór na płaszczyźnie zespolonej",
+          "instance": 6
+        },
+        {
+          "id": "z7zad4",
+          "label": "Pozostałe pierwiastki wielomianu",
+          "instance": 7
+        },
+        {
+          "id": "z7zad5",
+          "label": "Zbiór na płaszczyźnie zespolonej",
+          "instance": 8
+        }
+      ]
+    },
+    {
+      "id": "hw-8",
+      "kind": "homework",
+      "number": 8,
+      "title": "Zajęcia 8",
+      "topic": "Macierze i wyznaczniki — podstawy",
+      "default_title": "Praca domowa 8",
+      "tasks": [
+        {
+          "id": "z8zad0",
+          "label": "Działania na macierzach I",
+          "instance": 1
+        },
+        {
+          "id": "z8zad1",
+          "label": "Działania na macierzach II",
+          "instance": 2
+        },
+        {
+          "id": "z8zad2",
+          "label": "Działania na macierzach III",
+          "instance": 3
+        },
+        {
+          "id": "z8zad3",
+          "label": "Wyznaczniki macierzy",
+          "instance": 4
+        },
+        {
+          "id": "z8zad4",
+          "label": "Równanie macierzowe",
+          "instance": 5
+        }
+      ]
+    },
+    {
+      "id": "hw-9",
+      "kind": "homework",
+      "number": 9,
+      "title": "Zajęcia 9",
+      "topic": "Macierze, rząd i równania macierzowe",
+      "default_title": "Praca domowa 9",
+      "tasks": [
+        {
+          "id": "z9zad0",
+          "label": "Układ równań macierzowych",
+          "instance": 1
+        },
+        {
+          "id": "z9zad1",
+          "label": "Działania na macierzach",
+          "instance": 2
+        },
+        {
+          "id": "z9zad2",
+          "label": "Wyznacznik metodą Laplace’a",
+          "instance": 3
+        },
+        {
+          "id": "z9zad3",
+          "label": "Wyznacznik przekształceniami elementarnymi",
+          "instance": 4
+        },
+        {
+          "id": "z9zad4",
+          "label": "Rząd macierzy I",
+          "instance": 5
+        },
+        {
+          "id": "z9zad5",
+          "label": "Równanie AX = I",
+          "instance": 6
+        },
+        {
+          "id": "z9zad6",
+          "label": "Równanie macierzowe",
+          "instance": 7
+        }
+      ]
+    },
+    {
+      "id": "hw-10",
+      "kind": "homework",
+      "number": 10,
+      "title": "Zajęcia 10",
+      "topic": "Układy równań liniowych",
+      "default_title": "Praca domowa 10",
+      "tasks": [
+        {
+          "id": "z10zad3",
+          "label": "Twierdzenie Kroneckera–Capellego",
+          "instance": 1
+        },
+        {
+          "id": "z10zad0",
+          "label": "Układ — metoda macierzowa",
+          "instance": 2
+        },
+        {
+          "id": "z10zad1",
+          "label": "Układ — metoda Cramera",
+          "instance": 3
+        },
+        {
+          "id": "z10zad2",
+          "label": "Układ — metoda Gaussa",
+          "instance": 4
+        }
+      ]
+    },
+    {
+      "id": "hw-11",
+      "kind": "homework",
+      "number": 11,
+      "title": "Zajęcia 11",
+      "topic": "Przestrzenie i niezależność liniowa",
+      "default_title": "Praca domowa 11",
+      "tasks": [
+        {
+          "id": "z11zad0",
+          "label": "Czy struktura jest przestrzenią liniową",
+          "instance": 1
+        },
+        {
+          "id": "z11zad1",
+          "label": "Kombinacja i niezależność dwóch wektorów",
+          "instance": 2
+        },
+        {
+          "id": "z11zad2",
+          "label": "Wektor jako kombinacja liniowa",
+          "instance": 3
+        },
+        {
+          "id": "z11zad3",
+          "label": "Zależność liniowa wektorów",
+          "instance": 4
+        },
+        {
+          "id": "z11zad4",
+          "label": "Zależność liniowa wielomianów",
+          "instance": 5
+        }
+      ]
+    },
+    {
+      "id": "hw-12",
+      "kind": "homework",
+      "number": 12,
+      "title": "Zajęcia 12",
+      "topic": "Bazy, wymiar i współrzędne",
+      "default_title": "Praca domowa 12",
+      "tasks": [
+        {
+          "id": "z12zad0",
+          "label": "Czy układ może być bazą",
+          "instance": 1
+        },
+        {
+          "id": "z12zad1",
+          "label": "Parametr a zależność liniowa",
+          "instance": 2
+        },
+        {
+          "id": "z12zad2",
+          "label": "Współrzędne wektora w bazie",
+          "instance": 3
+        },
+        {
+          "id": "z12zad3",
+          "label": "Wymiar i baza podprzestrzeni",
+          "instance": 4
+        },
+        {
+          "id": "z12zad4",
+          "label": "Wymiar powłoki liniowej",
+          "instance": 5
+        },
+        {
+          "id": "z12zad5",
+          "label": "Baza wielomianów i kombinacja liniowa",
+          "instance": 6
+        }
+      ]
+    },
+    {
+      "id": "hw-13",
+      "kind": "homework",
+      "number": 13,
+      "title": "Zajęcia 13",
+      "topic": "Przekształcenia liniowe i wartości własne",
+      "default_title": "Praca domowa 13",
+      "tasks": [
+        {
+          "id": "z13zad0",
+          "label": "Badanie liniowości przekształcenia",
+          "instance": 1
+        },
+        {
+          "id": "z13zad1",
+          "label": "Macierz przekształcenia",
+          "instance": 2
+        },
+        {
+          "id": "z13zad3",
+          "label": "Jądro i obraz przekształcenia",
+          "instance": 3
+        },
+        {
+          "id": "z13zad4",
+          "label": "Wartości i wektory własne",
+          "instance": 4
+        },
+        {
+          "id": "z13zad5",
+          "label": "Macierz złożenia przekształceń",
+          "instance": 5
+        },
+        {
+          "id": "z13zad6",
+          "label": "Macierz przekształcenia odwrotnego",
+          "instance": 6
+        },
+        {
+          "id": "z13zad7",
+          "label": "Wyznaczanie przekształcenia z obrazów wektorów",
+          "instance": 7
+        }
+      ]
+    },
+    {
+      "id": "hw-14",
+      "kind": "homework",
+      "number": 14,
+      "title": "Zajęcia 14",
+      "topic": "Iloczyn skalarny i wektorowy",
+      "default_title": "Praca domowa 14",
+      "tasks": [
+        {
+          "id": "z14zad0",
+          "label": "Normy wektorów prostopadłych",
+          "instance": 1
+        },
+        {
+          "id": "z14zad1",
+          "label": "Kąt między wektorami",
+          "instance": 2
+        },
+        {
+          "id": "z14zad2",
+          "label": "Iloczyn skalarny",
+          "instance": 3
+        },
+        {
+          "id": "z14zad3",
+          "label": "Wektor prostopadły i pole równoległoboku",
+          "instance": 4
+        },
+        {
+          "id": "z14zad4",
+          "label": "Moduł iloczynu wektorowego",
+          "instance": 5
+        }
+      ]
+    },
+    {
+      "id": "hw-15",
+      "kind": "homework",
+      "number": 15,
+      "title": "Zajęcia 15",
+      "topic": "Proste i płaszczyzny w R³",
+      "default_title": "Praca domowa 15",
+      "tasks": [
+        {
+          "id": "z15zad0",
+          "label": "Płaszczyzna przez trzy punkty",
+          "instance": 1
+        },
+        {
+          "id": "z15zad1",
+          "label": "Prosta przez dwa punkty",
+          "instance": 2
+        },
+        {
+          "id": "z15zad2",
+          "label": "Prosta przez punkt z warunkiem kierunku",
+          "instance": 3
+        },
+        {
+          "id": "z15zad3",
+          "label": "Płaszczyzna przez punkt z warunkiem kierunku",
+          "instance": 4
+        },
+        {
+          "id": "z15zad4",
+          "label": "Prosta prostopadła do płaszczyzny",
+          "instance": 5
+        }
+      ]
+    },
+    {
+      "id": "hw-16",
+      "kind": "homework",
+      "number": 16,
+      "title": "Zajęcia 16",
+      "topic": "Wzajemne konstrukcje prostych i płaszczyzn",
+      "default_title": "Praca domowa 16",
+      "tasks": [
+        {
+          "id": "z16zad0",
+          "label": "Płaszczyzna zawierająca dwie proste",
+          "instance": 1
+        },
+        {
+          "id": "z16zad1",
+          "label": "Płaszczyzna zawierająca prostą i punkt",
+          "instance": 2
+        },
+        {
+          "id": "z16zad2",
+          "label": "Prosta równoległa przez punkt",
+          "instance": 3
+        },
+        {
+          "id": "z16zad3",
+          "label": "Płaszczyzna prostopadła do prostej",
+          "instance": 4
+        },
+        {
+          "id": "z16zad4",
+          "label": "Współliniowość punktów z parametrami",
+          "instance": 5
+        },
+        {
+          "id": "z16zad5",
+          "label": "Współpłaszczyznowość punktów z parametrem",
+          "instance": 6
+        }
+      ]
+    },
+    {
+      "id": "hw-17",
+      "kind": "homework",
+      "number": 17,
+      "title": "Zajęcia 17",
+      "topic": "Rzuty, kąty i odległości",
+      "default_title": "Praca domowa 17",
+      "tasks": [
+        {
+          "id": "z17zad1",
+          "label": "Rzut prostej na płaszczyznę",
+          "instance": 1
+        },
+        {
+          "id": "z17zad6",
+          "label": "Rzut wektora na wektor",
+          "instance": 2
+        },
+        {
+          "id": "z17zad0",
+          "label": "Rzut punktu na prostą i odległość",
+          "instance": 3
+        },
+        {
+          "id": "z17zad2",
+          "label": "Odległość punktu od płaszczyzny",
+          "instance": 4
+        },
+        {
+          "id": "z17zad4",
+          "label": "Położenie, kąt i odległość prostych",
+          "instance": 5
+        },
+        {
+          "id": "z17zad5",
+          "label": "Położenie, kąt i odległość płaszczyzn",
+          "instance": 6
+        }
+      ]
+    },
+    {
+      "id": "exam-k1",
+      "kind": "exam",
+      "title": "Kolokwium 1",
+      "topic": "Losowanie bez powtórzeń z puli zadań zapisanej w notebooku",
+      "default_title": "Kolokwium 1",
+      "pool": [
+        "z1zad3",
+        "z1zad7",
+        "z2zad6",
+        "z2zad7",
+        "z2zad8",
+        "z4zad1",
+        "z4zad2",
+        "z5zad0",
+        "z5zad1",
+        "z7zad0",
+        "z7zad1",
+        "z7zad2",
+        "z7zad3",
+        "z6zad5",
+        "z3zad6"
+      ],
+      "default_task_count": 5,
+      "pool_tasks": [
+        {
+          "id": "z1zad3",
+          "label": "Badanie tautologii I"
+        },
+        {
+          "id": "z1zad7",
+          "label": "Konstrukcja zdania z kwantyfikatorami"
+        },
+        {
+          "id": "z2zad6",
+          "label": "Dowód tożsamości zbiorowej"
+        },
+        {
+          "id": "z2zad7",
+          "label": "Rodzina zbiorów indeksowana parametrem"
+        },
+        {
+          "id": "z2zad8",
+          "label": "Nieskończone sumy i przekroje"
+        },
+        {
+          "id": "z4zad1",
+          "label": "Równanie trygonometryczne"
+        },
+        {
+          "id": "z4zad2",
+          "label": "Tożsamość trygonometryczna"
+        },
+        {
+          "id": "z5zad0",
+          "label": "Grupa i grupa abelowa"
+        },
+        {
+          "id": "z5zad1",
+          "label": "Badanie ciała I"
+        },
+        {
+          "id": "z7zad0",
+          "label": "Równanie zespolone — część rzeczywista i urojona I"
+        },
+        {
+          "id": "z7zad1",
+          "label": "Równanie zespolone — część rzeczywista i urojona II"
+        },
+        {
+          "id": "z7zad2",
+          "label": "Równanie zespolone — część rzeczywista i urojona III"
+        },
+        {
+          "id": "z7zad3",
+          "label": "Równanie w dziedzinie zespolonej"
+        },
+        {
+          "id": "z6zad5",
+          "label": "Zadanie z podanymi liczbami zespolonymi"
+        },
+        {
+          "id": "z3zad6",
+          "label": "Dziedzina i zbiór wartości"
+        }
+      ]
+    },
+    {
+      "id": "exam-k2",
+      "kind": "exam",
+      "title": "Kolokwium 2",
+      "topic": "Losowanie bez powtórzeń z puli zadań zapisanej w notebooku",
+      "default_title": "Kolokwium 2",
+      "pool": [
+        "z8zad2",
+        "z8zad3",
+        "z8zad4",
+        "z9zad1",
+        "z9zad7",
+        "z9zad6",
+        "z9zad5",
+        "z10zad4",
+        "z10zad4",
+        "z10zad4",
+        "z11zad1",
+        "z11zad2",
+        "z11zad3",
+        "z11zad4",
+        "z12zad1",
+        "z12zad2",
+        "z12zad5",
+        "z13zad2",
+        "z13zad3",
+        "z13zad4",
+        "z13zad5",
+        "z13zad6"
+      ],
+      "default_task_count": 5,
+      "pool_tasks": [
+        {
+          "id": "z8zad2",
+          "label": "Działania na macierzach III"
+        },
+        {
+          "id": "z8zad3",
+          "label": "Wyznaczniki macierzy"
+        },
+        {
+          "id": "z8zad4",
+          "label": "Równanie macierzowe"
+        },
+        {
+          "id": "z9zad1",
+          "label": "Działania na macierzach"
+        },
+        {
+          "id": "z9zad7",
+          "label": "Rząd macierzy II"
+        },
+        {
+          "id": "z9zad6",
+          "label": "Równanie macierzowe"
+        },
+        {
+          "id": "z9zad5",
+          "label": "Równanie AX = I"
+        },
+        {
+          "id": "z10zad4",
+          "label": "Liczba rozwiązań układu"
+        },
+        {
+          "id": "z11zad1",
+          "label": "Kombinacja i niezależność dwóch wektorów"
+        },
+        {
+          "id": "z11zad2",
+          "label": "Wektor jako kombinacja liniowa"
+        },
+        {
+          "id": "z11zad3",
+          "label": "Zależność liniowa wektorów"
+        },
+        {
+          "id": "z11zad4",
+          "label": "Zależność liniowa wielomianów"
+        },
+        {
+          "id": "z12zad1",
+          "label": "Parametr a zależność liniowa"
+        },
+        {
+          "id": "z12zad2",
+          "label": "Współrzędne wektora w bazie"
+        },
+        {
+          "id": "z12zad5",
+          "label": "Baza wielomianów i kombinacja liniowa"
+        },
+        {
+          "id": "z13zad2",
+          "label": "Współrzędne w bazie kanonicznej"
+        },
+        {
+          "id": "z13zad3",
+          "label": "Jądro i obraz przekształcenia"
+        },
+        {
+          "id": "z13zad4",
+          "label": "Wartości i wektory własne"
+        },
+        {
+          "id": "z13zad5",
+          "label": "Macierz złożenia przekształceń"
+        },
+        {
+          "id": "z13zad6",
+          "label": "Macierz przekształcenia odwrotnego"
+        }
+      ]
+    },
+    {
+      "id": "exam-k3",
+      "kind": "exam",
+      "title": "Kolokwium 3",
+      "topic": "Losowanie bez powtórzeń z puli zadań zapisanej w notebooku",
+      "default_title": "Kolokwium 3",
+      "pool": [
+        "z14zad0",
+        "z14zad1",
+        "z14zad2",
+        "z14zad3",
+        "z14zad4",
+        "z15zad0",
+        "z15zad1",
+        "z15zad4",
+        "z15zad3",
+        "z15zad2",
+        "z16zad0",
+        "z16zad1",
+        "z16zad3",
+        "z16zad4",
+        "z16zad2",
+        "z16zad5",
+        "z17zad5",
+        "z17zad2",
+        "z17zad6",
+        "z17zad4",
+        "z17zad1",
+        "z17zad0"
+      ],
+      "default_task_count": 5,
+      "pool_tasks": [
+        {
+          "id": "z14zad0",
+          "label": "Normy wektorów prostopadłych"
+        },
+        {
+          "id": "z14zad1",
+          "label": "Kąt między wektorami"
+        },
+        {
+          "id": "z14zad2",
+          "label": "Iloczyn skalarny"
+        },
+        {
+          "id": "z14zad3",
+          "label": "Wektor prostopadły i pole równoległoboku"
+        },
+        {
+          "id": "z14zad4",
+          "label": "Moduł iloczynu wektorowego"
+        },
+        {
+          "id": "z15zad0",
+          "label": "Płaszczyzna przez trzy punkty"
+        },
+        {
+          "id": "z15zad1",
+          "label": "Prosta przez dwa punkty"
+        },
+        {
+          "id": "z15zad4",
+          "label": "Prosta prostopadła do płaszczyzny"
+        },
+        {
+          "id": "z15zad3",
+          "label": "Płaszczyzna przez punkt z warunkiem kierunku"
+        },
+        {
+          "id": "z15zad2",
+          "label": "Prosta przez punkt z warunkiem kierunku"
+        },
+        {
+          "id": "z16zad0",
+          "label": "Płaszczyzna zawierająca dwie proste"
+        },
+        {
+          "id": "z16zad1",
+          "label": "Płaszczyzna zawierająca prostą i punkt"
+        },
+        {
+          "id": "z16zad3",
+          "label": "Płaszczyzna prostopadła do prostej"
+        },
+        {
+          "id": "z16zad4",
+          "label": "Współliniowość punktów z parametrami"
+        },
+        {
+          "id": "z16zad2",
+          "label": "Prosta równoległa przez punkt"
+        },
+        {
+          "id": "z16zad5",
+          "label": "Współpłaszczyznowość punktów z parametrem"
+        },
+        {
+          "id": "z17zad5",
+          "label": "Położenie, kąt i odległość płaszczyzn"
+        },
+        {
+          "id": "z17zad2",
+          "label": "Odległość punktu od płaszczyzny"
+        },
+        {
+          "id": "z17zad6",
+          "label": "Rzut wektora na wektor"
+        },
+        {
+          "id": "z17zad4",
+          "label": "Położenie, kąt i odległość prostych"
+        },
+        {
+          "id": "z17zad1",
+          "label": "Rzut prostej na płaszczyznę"
+        },
+        {
+          "id": "z17zad0",
+          "label": "Rzut punktu na prostą i odległość"
+        }
+      ]
+    },
+    {
+      "id": "exam-ka",
+      "kind": "exam",
+      "title": "Kolokwium przekrojowe A",
+      "topic": "Losowanie bez powtórzeń z puli zadań zapisanej w notebooku",
+      "default_title": "Kolokwium przekrojowe A",
+      "pool": [
+        "z1zad3",
+        "z1zad7",
+        "z2zad6",
+        "z2zad7",
+        "z2zad8",
+        "z4zad1",
+        "z4zad2",
+        "z5zad0",
+        "z5zad1",
+        "z7zad0",
+        "z7zad1",
+        "z7zad2",
+        "z7zad3",
+        "z6zad5",
+        "z3zad6",
+        "z8zad2",
+        "z8zad3",
+        "z8zad4",
+        "z9zad1",
+        "z9zad7",
+        "z9zad6",
+        "z9zad5",
+        "z10zad4",
+        "z10zad4",
+        "z10zad4",
+        "z11zad1",
+        "z11zad2",
+        "z11zad3",
+        "z11zad4",
+        "z12zad1",
+        "z12zad2",
+        "z12zad5",
+        "z13zad2",
+        "z13zad3",
+        "z13zad4",
+        "z13zad5",
+        "z13zad6",
+        "z14zad0",
+        "z14zad1",
+        "z14zad2",
+        "z14zad3",
+        "z14zad4",
+        "z15zad0",
+        "z15zad1",
+        "z15zad4",
+        "z15zad3",
+        "z15zad2",
+        "z16zad0",
+        "z16zad1",
+        "z16zad3",
+        "z16zad4",
+        "z16zad2",
+        "z16zad5",
+        "z17zad5",
+        "z17zad2",
+        "z17zad6",
+        "z17zad4",
+        "z17zad1",
+        "z17zad0"
+      ],
+      "default_task_count": 6,
+      "pool_tasks": [
+        {
+          "id": "z1zad3",
+          "label": "Badanie tautologii I"
+        },
+        {
+          "id": "z1zad7",
+          "label": "Konstrukcja zdania z kwantyfikatorami"
+        },
+        {
+          "id": "z2zad6",
+          "label": "Dowód tożsamości zbiorowej"
+        },
+        {
+          "id": "z2zad7",
+          "label": "Rodzina zbiorów indeksowana parametrem"
+        },
+        {
+          "id": "z2zad8",
+          "label": "Nieskończone sumy i przekroje"
+        },
+        {
+          "id": "z4zad1",
+          "label": "Równanie trygonometryczne"
+        },
+        {
+          "id": "z4zad2",
+          "label": "Tożsamość trygonometryczna"
+        },
+        {
+          "id": "z5zad0",
+          "label": "Grupa i grupa abelowa"
+        },
+        {
+          "id": "z5zad1",
+          "label": "Badanie ciała I"
+        },
+        {
+          "id": "z7zad0",
+          "label": "Równanie zespolone — część rzeczywista i urojona I"
+        },
+        {
+          "id": "z7zad1",
+          "label": "Równanie zespolone — część rzeczywista i urojona II"
+        },
+        {
+          "id": "z7zad2",
+          "label": "Równanie zespolone — część rzeczywista i urojona III"
+        },
+        {
+          "id": "z7zad3",
+          "label": "Równanie w dziedzinie zespolonej"
+        },
+        {
+          "id": "z6zad5",
+          "label": "Zadanie z podanymi liczbami zespolonymi"
+        },
+        {
+          "id": "z3zad6",
+          "label": "Dziedzina i zbiór wartości"
+        },
+        {
+          "id": "z8zad2",
+          "label": "Działania na macierzach III"
+        },
+        {
+          "id": "z8zad3",
+          "label": "Wyznaczniki macierzy"
+        },
+        {
+          "id": "z8zad4",
+          "label": "Równanie macierzowe"
+        },
+        {
+          "id": "z9zad1",
+          "label": "Działania na macierzach"
+        },
+        {
+          "id": "z9zad7",
+          "label": "Rząd macierzy II"
+        },
+        {
+          "id": "z9zad6",
+          "label": "Równanie macierzowe"
+        },
+        {
+          "id": "z9zad5",
+          "label": "Równanie AX = I"
+        },
+        {
+          "id": "z10zad4",
+          "label": "Liczba rozwiązań układu"
+        },
+        {
+          "id": "z11zad1",
+          "label": "Kombinacja i niezależność dwóch wektorów"
+        },
+        {
+          "id": "z11zad2",
+          "label": "Wektor jako kombinacja liniowa"
+        },
+        {
+          "id": "z11zad3",
+          "label": "Zależność liniowa wektorów"
+        },
+        {
+          "id": "z11zad4",
+          "label": "Zależność liniowa wielomianów"
+        },
+        {
+          "id": "z12zad1",
+          "label": "Parametr a zależność liniowa"
+        },
+        {
+          "id": "z12zad2",
+          "label": "Współrzędne wektora w bazie"
+        },
+        {
+          "id": "z12zad5",
+          "label": "Baza wielomianów i kombinacja liniowa"
+        },
+        {
+          "id": "z13zad2",
+          "label": "Współrzędne w bazie kanonicznej"
+        },
+        {
+          "id": "z13zad3",
+          "label": "Jądro i obraz przekształcenia"
+        },
+        {
+          "id": "z13zad4",
+          "label": "Wartości i wektory własne"
+        },
+        {
+          "id": "z13zad5",
+          "label": "Macierz złożenia przekształceń"
+        },
+        {
+          "id": "z13zad6",
+          "label": "Macierz przekształcenia odwrotnego"
+        },
+        {
+          "id": "z14zad0",
+          "label": "Normy wektorów prostopadłych"
+        },
+        {
+          "id": "z14zad1",
+          "label": "Kąt między wektorami"
+        },
+        {
+          "id": "z14zad2",
+          "label": "Iloczyn skalarny"
+        },
+        {
+          "id": "z14zad3",
+          "label": "Wektor prostopadły i pole równoległoboku"
+        },
+        {
+          "id": "z14zad4",
+          "label": "Moduł iloczynu wektorowego"
+        },
+        {
+          "id": "z15zad0",
+          "label": "Płaszczyzna przez trzy punkty"
+        },
+        {
+          "id": "z15zad1",
+          "label": "Prosta przez dwa punkty"
+        },
+        {
+          "id": "z15zad4",
+          "label": "Prosta prostopadła do płaszczyzny"
+        },
+        {
+          "id": "z15zad3",
+          "label": "Płaszczyzna przez punkt z warunkiem kierunku"
+        },
+        {
+          "id": "z15zad2",
+          "label": "Prosta przez punkt z warunkiem kierunku"
+        },
+        {
+          "id": "z16zad0",
+          "label": "Płaszczyzna zawierająca dwie proste"
+        },
+        {
+          "id": "z16zad1",
+          "label": "Płaszczyzna zawierająca prostą i punkt"
+        },
+        {
+          "id": "z16zad3",
+          "label": "Płaszczyzna prostopadła do prostej"
+        },
+        {
+          "id": "z16zad4",
+          "label": "Współliniowość punktów z parametrami"
+        },
+        {
+          "id": "z16zad2",
+          "label": "Prosta równoległa przez punkt"
+        },
+        {
+          "id": "z16zad5",
+          "label": "Współpłaszczyznowość punktów z parametrem"
+        },
+        {
+          "id": "z17zad5",
+          "label": "Położenie, kąt i odległość płaszczyzn"
+        },
+        {
+          "id": "z17zad2",
+          "label": "Odległość punktu od płaszczyzny"
+        },
+        {
+          "id": "z17zad6",
+          "label": "Rzut wektora na wektor"
+        },
+        {
+          "id": "z17zad4",
+          "label": "Położenie, kąt i odległość prostych"
+        },
+        {
+          "id": "z17zad1",
+          "label": "Rzut prostej na płaszczyznę"
+        },
+        {
+          "id": "z17zad0",
+          "label": "Rzut punktu na prostą i odległość"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+FROM sagemath/sagemath:10.9
+
+USER root
+
+# Vercel Container Registry przyjmuje warstwy skompresowane do 500 MB.
+# Instalujemy tylko pakiety LaTeX używane przez generator i rozdzielamy je
+# na małe warstwy. Poprzednia wersja instalowała latex-extra oraz duży zestaw
+# fontów w jednej warstwie, co mogło zablokować wysyłanie obrazu do VCR.
+RUN apt-get update \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+       texlive-latex-base \
+       texlive-latex-recommended \
+       lmodern \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN apt-get update \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+       texlive-lang-polish \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN sage -pip install --no-cache-dir \
+    fastapi==0.117.1 \
+    "uvicorn[standard]==0.36.0" \
+    pydantic==2.11.9
+
+WORKDIR /app
+COPY . /app
+ENV PYTHONUNBUFFERED=1 \
+    HOME=/tmp/sage-home \
+    SAGE_DOT_SAGE=/tmp/sage-home/.sage
+
+EXPOSE 80
+ENTRYPOINT []
+CMD ["sh", "-c", "mkdir -p \"$HOME\" \"$SAGE_DOT_SAGE\" && sage -python -m uvicorn app:app --host 0.0.0.0 --port ${PORT:-80}"]

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Generator losowych zestawów zadań matematycznych oparty na SageMath.">
+  <title>Generator zestawów z Matematyki</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="eyebrow">SageMath · LaTeX · PDF</div>
+      <h1>Generator zestawów z Matematyki</h1>
+      <p>Wybierz zajęcia, ustaw liczbę wariantów i pobierz gotowy PDF. Każde generowanie tworzy nowy losowy zestaw; podany seed pozwala go później odtworzyć.</p>
+      <div class="hero-badges" aria-label="Najważniejsze funkcje">
+        <span>17 tematów zajęć</span><span>kolokwia</span><span>odpowiedzi</span><span>powtarzalny seed</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card form-card" aria-labelledby="generator-title">
+        <div class="section-heading">
+          <div><span class="step">01</span><h2 id="generator-title">Ustawienia zestawu</h2></div>
+          <span class="status-dot"><i></i> Silnik SageMath</span>
+        </div>
+
+        <form id="generator-form">
+          <div class="field full">
+            <label for="document-id">Zajęcia lub kolokwium</label>
+            <select id="document-id" name="document_id" required></select>
+            <p class="hint" id="document-topic"></p>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="variants">Liczba wariantów</label>
+              <input id="variants" name="variants" type="number" min="1" max="20" value="1" required>
+            </div>
+            <div class="field" id="tasks-count-field" hidden>
+              <label for="tasks-per-variant">Zadań w wariancie</label>
+              <input id="tasks-per-variant" name="tasks_per_variant" type="number" min="1" max="12" value="5">
+            </div>
+            <div class="field">
+              <label for="seed">Seed <span class="optional">opcjonalnie</span></label>
+              <input id="seed" name="seed" type="number" min="0" placeholder="losowy">
+            </div>
+          </div>
+
+          <details class="details-panel">
+            <summary>Dane na nagłówku PDF</summary>
+            <div class="field-grid details-content">
+              <div class="field">
+                <label for="course-name">Nazwa kursu</label>
+                <input id="course-name" name="course_name" value="Matematyka 1" maxlength="100">
+              </div>
+              <div class="field">
+                <label for="document-title">Tytuł dokumentu</label>
+                <input id="document-title" name="document_title" maxlength="120">
+              </div>
+              <div class="field">
+                <label for="teacher-name">Prowadząca / prowadzący</label>
+                <input id="teacher-name" name="teacher_name" maxlength="100" placeholder="np. dr Anna Kowalska">
+              </div>
+              <div class="field">
+                <label for="group-name">Grupa</label>
+                <input id="group-name" name="group_name" maxlength="80" placeholder="np. INF-1A">
+              </div>
+            </div>
+          </details>
+
+          <div class="switch-row">
+            <label class="switch"><input id="include-answers" type="checkbox" checked><span></span>Dołącz odpowiedzi</label>
+            <label class="switch"><input id="student-fields" type="checkbox" checked><span></span>Pola dla studenta</label>
+          </div>
+
+          <div id="task-section" class="task-section">
+            <div class="task-heading">
+              <div><span class="step">02</span><h2>Zakres zadań</h2></div>
+              <button type="button" class="text-button" id="toggle-all">Odznacz wszystkie</button>
+            </div>
+            <div id="task-list" class="task-list"></div>
+            <p id="exam-pool-note" class="hint" hidden></p>
+          </div>
+
+          <button class="primary-button" id="generate-button" type="submit">
+            <span class="button-label">Generuj PDF</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+          <div id="status" class="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <aside class="side-stack">
+        <section class="card preview-card">
+          <span class="step">03</span>
+          <h2>Co otrzymasz</h2>
+          <div class="paper-preview" aria-hidden="true">
+            <div class="paper-top"><span></span><span></span></div>
+            <div class="paper-title"></div>
+            <div class="paper-line wide"></div><div class="paper-line"></div>
+            <div class="paper-question"><b>1</b><span></span></div>
+            <div class="paper-line wide"></div><div class="paper-line short"></div>
+            <div class="paper-question"><b>2</b><span></span></div>
+            <div class="paper-line"></div>
+          </div>
+          <ul class="feature-list">
+            <li>jeden PDF z wszystkimi wariantami,</li>
+            <li>każdy wariant od nowej strony,</li>
+            <li>opcjonalny klucz odpowiedzi na końcu,</li>
+            <li>seed zapisany w stopce dokumentu.</li>
+          </ul>
+        </section>
+        <section class="card note-card">
+          <h3>Wskazówka</h3>
+          <p>Dla różnych grup pozostaw puste pole seed. Do ponownego wygenerowania identycznego zestawu wpisz numer zapisany w stopce wcześniejszego PDF.</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer>Generator oparty na kodzie z notebooka <code>PracaDomowaSage.ipynb</code>.</footer>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
